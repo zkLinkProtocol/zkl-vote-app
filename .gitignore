@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Env — NEVER commit these
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Claude Code per-project state
+.claude/

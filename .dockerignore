@@ -1,0 +1,16 @@
+**/node_modules
+**/dist
+**/out
+**/cache
+**/cache-zk
+**/artifacts-zk
+**/broadcast
+**/.env
+**/.env.*
+**/deployments-zk
+.git
+.claude
+.vscode
+.idea
+contracts/lib
+**/.DS_Store

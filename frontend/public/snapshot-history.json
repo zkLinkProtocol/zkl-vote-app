@@ -1,0 +1,131 @@
+{
+  "source": "https://snapshot.box/#/s:zklink.eth",
+  "space": "zklink.eth",
+  "spaceName": "zkLink",
+  "fetchedAt": "2026-04-19T15:35:40Z",
+  "proposals": [
+    {
+      "id": "0x11463868cb27f6999aa347c73da6aac898842edbe2a1fe92d7c7e964e5644fb3",
+      "title": "[No.4] Proposal to Bridge 2% of ZKL to the Solana Blockchain to Foster Collaboration and Integration with the Solana Ecosystem",
+      "body": "## Proposal Summary ##\nThis governance proposal aims to bridge 2% of ZKL tokens to the Solana blockchain to encourage and facilitate collaboration and integration between the zkLink and Solana ecosystems, with a particular emphasis on upcoming partnerships with Solana AI Agent projects.\n---\n## Funding Source ## \nThe funds for this initiative will come from the zkLink Ecosystem Development treasury.\n---\n## Motivation ## \n• Ecosystem Expansion: By bridging ZKL to Solana, we are setting the stage for future collaborations with Solana's AI Agent projects, which hold the potential to revolutionize DeFi services and offerings.\n• Increased Visibility: This initiative will increase the visibility and utility of ZKL within the rapidly growing Solana ecosystem, potentially attracting new users and developers.\n• Strategic Partnerships: The collaboration with Solana-based projects, especially AI Agent projects, will open up new opportunities for both ecosystems to innovate and grow together.\n\n---\n## Strategic Alignment ##\nThe proposal aligns with zkLink's long-term vision of building a more interconnected and collaborative blockchain ecosystem. By bridging assets to Solana, zkLink is taking a proactive step towards achieving greater ecosystem synergy and user engagement, while also exploring the cutting-edge possibilities powered by AI.\n---\n## Conflict of Interest Declaration ##\nThere are no known conflicts of interest between zkLink Labs and any Solana-based projects regarding this proposal. The decision to bridge ZKL tokens to the Solana blockchain is solely for the purpose of ecosystem development and collaboration, including with AI Agent initiatives.\n---\n## Voting Options ##\nThe voting format for this proposal is basic voting, with participants having three options:\n\n• For: Support the bridging of 2% of ZKL to the Solana blockchain to foster collaboration and integration with the Solana ecosystem, including future partnerships with Solana AI Agent projects.\n• Against: Oppose the bridging of ZKL to the Solana blockchain.\n• Abstain: Neutral, with no specific stance on the proposal.\n\nWe encourage all stakeholders to participate in this vote and help shape the future of zkLink's collaboration with the Solana ecosystem, particularly in the area of AI-driven innovation.",
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        91330.93761043512,
+        593,
+        0
+      ],
+      "scoresTotal": 91923.93761043512,
+      "votes": 230,
+      "state": "closed",
+      "author": "0x9FA3b1D0D516E92b7576AC9DD2Ed8f9d3Fc34e27",
+      "type": "basic",
+      "startTime": 1747387800,
+      "endTime": 1747647000,
+      "snapshotBlock": 7975652,
+      "created": 1747386597,
+      "url": "https://snapshot.box/#/s:zklink.eth/proposal/0x11463868cb27f6999aa347c73da6aac898842edbe2a1fe92d7c7e964e5644fb3"
+    },
+    {
+      "id": "0x7f2f95c956cae662d5bef82d82a7a61c748c760dbb473b9cbe3108a961413dcd",
+      "title": "[No.3] Proposal to Integrate Symbiotic and Adjust OP Rollup Chain Deposit Functionality",
+      "body": "## Proposal Summary\n\nThis governance proposal seeks to achieve two key outcomes:\n1.\t**Integration of Symbiotic**: Implementing Symbiotic to enhance zkLink Nova’s overall security with a pause functionality.\n2.\t**Adjustment to OP Rollup Chains Deposit**: Temporarily suspending deposit functionality for OP Rollup chains (withdrawals will remain unaffected), with a focus on reducing withdrawal times and optimizing system performance.\n------\n## Motivation\n1. Temporary Suspension of OP Rollup chains Deposit\n\t•\t**Operational Simplicity**: This measure does not require significant system changes, ensuring smooth implementation.\n\t•\t**Enhanced Withdrawal Speeds**: By suspending deposits from OP Rollup chains, zkLink Nova’s withdrawal time can be reduced to 1 day, improving user experience.\n\n2. Integration of Symbiotic with Arbitrator Pause Functionality\n\t•\t**Minimal System Changes**: Adding a pause feature to the Arbitrator module introduces minimal modification to the existing system, thus keeping risks low.\n\t•\t**Enhanced Security**: Leveraging Symbiotic’s consensus security mechanism to introduce an additional insurance layer, thereby strengthening the overall security framework of zkLink Nova.\n\n3. Strategic Alignment\nThese adjustments align with zkLink Nova’s long-term vision of maintaining operational efficiency, user satisfaction, and robust security standards. Additionally, empowering Symbiotic within the ecosystem creates new opportunities for broader collaboration.\n-----\n## Conflict of Interest Declaration\nThere are no known financial or contractual relationships between zkLink Labs and Symbiotic at this time. Similarly, there are no dependencies or existing commitments tied to the proposed adjustment for OP Rollup chains deposit.\n\n-----\n**Voting Options**\n\nThe voting format for this proposal is basic voting, with participants having three options:\n\n\t•\tFor: Support the integration of Symbiotic and suspension of OP Rollup chain deposits.\n\t•\tAgainst: Oppose the proposed changes.\n\t•\tAbstain: Neutral, with no specific stance on the proposal.",
+      "choices": [
+        "For",
+        "Against",
+        "Abstain"
+      ],
+      "scores": [
+        150712.6488706507,
+        1032,
+        367
+      ],
+      "scoresTotal": 152111.6488706507,
+      "votes": 324,
+      "state": "closed",
+      "author": "0x9FA3b1D0D516E92b7576AC9DD2Ed8f9d3Fc34e27",
+      "type": "basic",
+      "startTime": 1735516800,
+      "endTime": 1735776000,
+      "snapshotBlock": 7408438,
+      "created": 1735392383,
+      "url": "https://snapshot.box/#/s:zklink.eth/proposal/0x7f2f95c956cae662d5bef82d82a7a61c748c760dbb473b9cbe3108a961413dcd"
+    },
+    {
+      "id": "0x25b81d9b06bf480787aa859c948831b5a86d8ce60523344aefbae93437530973",
+      "title": "[No.2] Selection of the Next Network for Integration with zkLink Nova",
+      "body": "### Proposal summary\n\nThis governance proposal seeks to determine the next network to be integrated with zkLink Nova. The options under consideration include Mode, Taiko, and X Layer. \n\n\n### Motivation\n\nThe primary goal of integrating a new network with zkLink Nova is to expand the capabilities of zkLink Nova by increasing its asset diversity and broadening its liquidity base. This allows zkLink Nova users to interact with a wider range of assets that are natively available on the new network, thereby enhancing the user experience and potential yield opportunities.\n\nFurthermore, the integration will strengthen zkLink Nova’s position within the Ethereum ecosystem through increased liquidity aggregation and attract a wider community of users and dApp developers to the zkLink Nova ecosystem.\n\nSelecting the next network for integration is thus a strategic priority that supports our long-term objectives of growth and furthers our mission of liquidity aggregation.\n\n\n### Conflict of Interest Declaration\n\nThere are no current financial or contractual relationships between zkLink Labs and the labs or foundations associated with Mode and Taiko. OKX Ventures is an investor in zkLink. Despite this past funding, there have been no exchanges of funds or tokens related to this current integration proposal.",
+      "choices": [
+        "Mode",
+        "Taiko",
+        "X Layer"
+      ],
+      "scores": [
+        77090.13599569272,
+        112254.09426487166,
+        26786.00900724294
+      ],
+      "scoresTotal": 216130.23926780713,
+      "votes": 1324,
+      "state": "closed",
+      "author": "0x2489581b5a68BF153068259f3f1D69173D8256fA",
+      "type": "single-choice",
+      "startTime": 1721836800,
+      "endTime": 1722441600,
+      "snapshotBlock": 4432187,
+      "created": 1721828793,
+      "url": "https://snapshot.box/#/s:zklink.eth/proposal/0x25b81d9b06bf480787aa859c948831b5a86d8ce60523344aefbae93437530973"
+    },
+    {
+      "id": "0x42f748e635d01aee7d446c90948736f72eea189fe8d8ae28cc986bcc71a5b8eb",
+      "title": "[No.1] Establishing Minimum Balance Requirements for Proposal Creation",
+      "body": "### Proposal summary\n\nThis governance proposal seeks to establish a minimum balance requirement for creating governance proposals within the zkLink ecosystem. The intent is to ensure that participants who propose changes have a vested interest in zkLink's well-being and sufficient stake to align their proposals with the broader community's interests. Three options for the minimum balance requirement are presented for consideration: 100,000 ZKL, 250,000 ZKL, and 1,000,000 ZKL.\n\n### Motivation\n\nTo effectively manage the governance of our ecosystem, it is crucial to find a balance between inclusivity and the integrity of the proposal mechanism. The introduction of a minimum balance requirement serves as a safeguard against spam and ensures that proposers are significantly invested in the ecosystem's success.  Establishing a minimum balance requirement is a common practice to achieve these goals.\n\nHigher thresholds involved in the proposal process are expected to enhance the seriousness and quality of submissions. Conversely, a lower threshold fosters broader community participation, enabling a diverse range of voices to contribute to the zkLink’s future development. \n\n### Specification\n\nOptions for Minimum Balance Requirement\n\nOption A: 100,000 ZKL - This level makes the proposal process accessible to a larger group of stakeholders, promoting a democratic approach while still filtering out low-effort spam.\n\nOption B: 250,000 ZKL - A mid-range option that increases the stakes for proposal submission, likely reducing the number of frivolous proposals and ensuring a more serious commitment from proposers.\n\nOption C: 1,000,000 ZKL - This highest level restricts proposal rights to the most invested community members, significantly enhancing the quality and relevance of proposals but at the risk of reducing participation.",
+      "choices": [
+        "100,000 ZKL",
+        "250,000 ZKL",
+        "1,000,000 ZKL"
+      ],
+      "scores": [
+        59384.54701749927,
+        109465.83166547168,
+        38564.95078170022
+      ],
+      "scoresTotal": 207415.3294646709,
+      "votes": 1296,
+      "state": "closed",
+      "author": "0x2489581b5a68BF153068259f3f1D69173D8256fA",
+      "type": "single-choice",
+      "startTime": 1721836800,
+      "endTime": 1722441600,
+      "snapshotBlock": 4431963,
+      "created": 1721828376,
+      "url": "https://snapshot.box/#/s:zklink.eth/proposal/0x42f748e635d01aee7d446c90948736f72eea189fe8d8ae28cc986bcc71a5b8eb"
+    },
+    {
+      "id": "0x612a3bd6b85b11ce1e5b13e0eb0cc5e92d26828bfa1d01dcc26bfc289be28d36",
+      "title": "[Preview] Establishing zkLink Eco Fund",
+      "body": "This is a preview proposal, results are not binding.\n\n### Proposal Summary\nThis proposal seeks to establish an Eco Fund under the zkLink ecosystem. Currently, 22.5% of ZKL tokens are allocated for ecosystem development, with 2% already earmarked for ecosystem grants. The proposed Eco Fund will operate under different mandate compared to the existing Eco Grant program, with the specific allocation for the Eco Fund to be determined by a separate vote following this proposal.\n\n### Motivation\nzkLink Labs has allocated a significant portion of ZKL tokens to encourage growth and innovation within its community through ecosystem development. While Ecosystem Grants focus on supporting projects that integrate directly with zkLink Nova / zkLink X, the Eco Fund is designed to support a broader array of projects, ventures, and partnerships through investment. The Eco Fund aims to strengthen the ecosystem, enhance network effects, support complementary technologies, boost zkLink's global visibility, and foster synergies across the broader blockchain ecosystem.\n\n### Specification\n\nProposal for the zkLink Eco Fund\n  \n1. Objective: To establish the zkLink Eco Fund, designed to support a broader array of projects, ventures, and partnerships through investment. This fund aims to enhance zkLink’s network effects as well as fostering synergies across the broader blockchain ecosystem. The fund is also committed to support the wider blockchain technology innovation.\n\n2. Funding Allocation: The specific allocation for the Eco Fund will be determined through a subsequent round of voting, ensuring community engagement and approval in determining the size of the fund from the already allocated 22.5% of ZKL tokens for ecosystem development.\n\n3. Management and Oversight: The management structure for the Eco Fund will be outlined, detailing the governance processes for funding decisions, including selection criteria, monitoring, and performance evaluation of funding projects.\n\n### Next Steps\n\n1. Community Voting: Should the proposal be approved, a subsequent vote will be initiated to decide the specific percentage of the 22.5% ZKL allocation to be directed towards the Eco Fund.\n   \n2. Implementation: Post-voting, if the establishment of the Eco Fund is approved, detailed governance and management structures will be developed and shared with the community for further inputs and finalization.",
+      "choices": [
+        "In favor",
+        "Against"
+      ],
+      "scores": [
+        0,
+        0
+      ],
+      "scoresTotal": 0,
+      "votes": 0,
+      "state": "closed",
+      "author": "0x2489581b5a68BF153068259f3f1D69173D8256fA",
+      "type": "basic",
+      "startTime": 1722182400,
+      "endTime": 1722787200,
+      "snapshotBlock": 4312486,
+      "created": 1721582988,
+      "url": "https://snapshot.box/#/s:zklink.eth/proposal/0x612a3bd6b85b11ce1e5b13e0eb0cc5e92d26828bfa1d01dcc26bfc289be28d36"
+    }
+  ]
+}

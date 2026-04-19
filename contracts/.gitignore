@@ -1,0 +1,27 @@
+# --- Secrets (must never be committed) ---
+.env
+.env.local
+.env.*.local
+
+# --- Foundry ---
+out/
+cache/
+broadcast/**/dry-run/
+# Keep actual broadcast records (tx hashes, addresses) for reproducibility.
+# Delete the line above if you would rather keep them private.
+
+# --- Hardhat / zksolc ---
+artifacts-zk/
+cache-zk/
+deployments-zk/
+typechain/
+typechain-types/
+
+# --- Node ---
+node_modules/
+pnpm-debug.log*
+npm-debug.log*
+yarn-error.log*
+
+# --- OS ---
+.DS_Store

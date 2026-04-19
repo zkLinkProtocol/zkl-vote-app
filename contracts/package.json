@@ -1,0 +1,17 @@
+{
+  "name": "zkl-vote-contracts",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "compile:zk": "hardhat compile --network zkLinkNova",
+    "deploy:nova": "hardhat deploy-zksync --script deploy-nova.ts --network zkLinkNova"
+  },
+  "devDependencies": {
+    "@matterlabs/hardhat-zksync": "^1.4.0",
+    "ethers": "^6.13.0",
+    "hardhat": "^2.22.19",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0",
+    "zksync-ethers": "^6.15.0"
+  }
+}

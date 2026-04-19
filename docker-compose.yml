@@ -1,0 +1,13 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_WALLETCONNECT_PROJECT_ID: "${VITE_WALLETCONNECT_PROJECT_ID:-}"
+        VITE_LAUNCH_AT: "${VITE_LAUNCH_AT:-}"
+    image: zkl-vote-app:latest
+    container_name: zkl-vote-app
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8999}:80"
